@@ -1,0 +1,7 @@
+{
+  "name": "atvd-cards",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
