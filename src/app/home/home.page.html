@@ -1,20 +1,99 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      Escola Técnica de Tecnologia
     </ion-title>
+  </ion-toolbar>
+   <ion-toolbar>
+    <ion-searchbar placeholder="Procurar cursos"></ion-searchbar>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
+   <div class="topo">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+    <h1>Bem-vindo à Escola Técnica de Tecnologia!</h1>
+
+    <p>
+      Aqui você encontrará uma variedade de cursos técnicos para impulsionar sua carreira na área de tecnologia.
+    </p>
+
   </div>
+
+  <ion-grid>
+    <ion-row>
+      <ion-col size="12" size-sm="6" size-md="4" size-lg="4">
+        <ion-card class="card-curso azul">
+          <ion-card-header>
+            <div class="icone azul-bg">
+              <ion-icon name="globe-outline"></ion-icon>
+            </div>
+            <ion-card-title>Informática para Internet</ion-card-title>
+            <h3 class="subtitulo">
+                 Desenvolvimento Web
+            </h3>
+          </ion-card-header>
+          <ion-card-content>
+             <p>
+             Aprenda a desenvolver websites modernos, aplicações web responsivas e experiências digitais completas. O curso aborda HTML, CSS, JavaScript, design de interfaces e conceitos de desenvolvimento front-end e back-end.
+            </p>
+
+            <ion-button fill="clear" class="btn-azul">
+              Saiba mais
+            </ion-button>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+
+      <ion-col size="12" size-sm="6" size-md="4" size-lg="4">
+        <ion-card class="card-curso verde">
+          <ion-card-header>
+             <div class="icone verde-bg">
+              <ion-icon name="code-slash-outline"></ion-icon>
+            </div>
+            <ion-card-title>Desenvolvimento de Sistemas</ion-card-title>
+              <h3 class="subtitulo">
+                Programação e Software
+              </h3>
+          </ion-card-header>
+          <ion-card-content>
+            <p>
+              Domine lógica de programação, banco de dados, análise de sistemas e desenvolvimento de softwares. Aprenda a criar aplicações completas utilizando tecnologias modernas e práticas utilizadas no mercado.
+            </p>
+
+
+            <ion-button fill="clear" class="btn-verde">
+              Saiba mais
+            </ion-button>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+
+      <ion-col size="12" size-sm="6" size-md="4" size-lg="4">
+        <ion-card class="card-curso roxo">
+          <ion-card-header>
+            <div class="icone roxo-bg">
+              <ion-icon name="headset-outline"></ion-icon>
+            </div>
+            <ion-card-title>Informática para suporte</ion-card-title>
+            <h3 class="subtitulo">
+              Redes e Manutenção
+            </h3>
+          </ion-card-header>
+          <ion-card-content>
+             <p>
+              Conheça os fundamentos da manutenção de computadores, redes e suporte técnico. Aprenda a diagnosticar problemas, configurar sistemas e oferecer suporte eficiente para usuários e empresas.
+            </p>
+
+
+             <ion-button fill="clear" class="btn-roxo">
+              Saiba mais
+            </ion-button>
+
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
 </ion-content>
